@@ -1,68 +1,91 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Smart Water Tank System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: Arial, sans-serif;
-}
+    <title>Smart Water Tank Management</title>
 
-body {
-    background: #f0f5fb;
-    color: #1e293b;
-}
+    <link rel="stylesheet" href="style.css">
+</head>
 
-header {
-    background: #0c2d57;
-    color: white;
-    padding: 22px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+<body>
 
-header h1 {
-    font-size: 23px;
-}
+    <header>
+        <h1>Smart Water Tank Management</h1>
+        <p>IoT Based Water Monitoring System</p>
+    </header>
 
-header p {
-    color: #bfdbfe;
-    margin-top: 6px;
-    font-size: 13px;
-}
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#about">About</a>
+    </nav>
 
-.status {
-    background: #166534;
-    padding: 9px 14px;
-    border-radius: 20px;
-    font-size: 12px;
-}
+    <section id="home" class="hero">
+        <h2>Welcome to Smart Water Tank System</h2>
+        <p>
+            Monitor your water tank level easily and
+            efficiently using IoT technology.
+        </p>
+        <a href="#dashboard" class="btn">View Dashboard</a>
+    </section>
 
-.container {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 20px;
-}
+    <section id="dashboard">
 
-.welcome {
-    margin-bottom: 25px;
-}
+        <h2>Water Tank Dashboard</h2>
 
-.welcome h2 {
-    font-size: 26px;
-    margin-bottom: 8px;
-}
+        <div class="container">
 
-.welcome p {
-    color: #64748b;
-}
+            <div class="card">
+                <h3>Water Level</h3>
+                <div class="tank">
+                    <div id="water"></div>
+                    <span id="percentage">0%</span>
+                </div>
+                <p id="status">Tank Status: Waiting...</p>
+            </div>
 
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fi
+            <div class="card">
+                <h3>Sensor Readings</h3>
+
+                <p>Distance:
+                    <strong id="distance">-- cm</strong>
+                </p>
+
+                <p>Water Height:
+                    <strong id="height">-- cm</strong>
+                </p>
+
+                <p>Water Percentage:
+                    <strong id="level">-- %</strong>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Connection Status</h3>
+                <p id="connection">Waiting for ESP32...</p>
+                <p>Last Update:</p>
+                <strong id="lastUpdate">--</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About the Project</h2>
+        <p>
+            Smart Water Tank Management is an IoT project
+            designed to monitor water levels using an ESP32
+            and an ultrasonic sensor.
+        </p>
+    </section>
+
+    <footer>
+        <p>Smart Water Tank Management System</p>
+        <p>ESP32 | IoT | HTML | CSS | JavaScript</p>
+    </footer>
+
+</body>
+</html>
